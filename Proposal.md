@@ -10,5 +10,6 @@ Basic Features:
 * Activation buzzer, buzzes when pressure sensor or emergency bypass button is pressed or triggered.
 
 Advanced Features: 
+* Acceleration detection system, uses an accelerator to measure the speed at which the lifter is moving to detect muscle fatigue and a slowing pace.
 
 **Plan:**
