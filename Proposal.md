@@ -21,7 +21,7 @@ Danielle: Research how electronic actuator functions in relation to the code. Fi
 
 Matt: Create system where an accelerometer triggers a buzzer during a long period of no movement or with rapid downward movement.
 
-Sean:
+Sean: Use ultrasonic sensor to determine its distance from an object. Determine an acceptable distance range to follow the bar.
 
 _4-8 Weeks:_ The rest of these tasks will be completed as a group. 
 
