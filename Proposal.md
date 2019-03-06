@@ -4,7 +4,8 @@ Goal: Our goal is to create a robot/device that can function as a spotter for th
 
 Features: 
 Basic Features: 
-* Emergency response lifter, uses electronic actuator with pressure sensor.    
+* Emergency response system, uses electronic actuator with pressure sensors that the user can trigger for spotter to activate.
+*    
 
 Advanced Features: 
 
