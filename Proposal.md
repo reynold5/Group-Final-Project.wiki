@@ -13,3 +13,7 @@ Optional Features:
 * Reed switch to indicated when the user has started bench pressing, starts whole system.
 
 **Plan:**
+_Within 4 weeks:_
+Danielle: Research how electronic actuator functions in relation to the code.
+Matt: 
+Sean:
