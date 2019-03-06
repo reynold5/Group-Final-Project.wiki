@@ -23,5 +23,7 @@ Matt: Create system where an accelerometer triggers a buzzer during a long perio
 
 Sean:
 
-_4-8 Weeks:_
+_4-8 Weeks:_ The rest of these tasks will be completed as a group. 
+
+Generally, at this point we will be combining the systems that we've worked on individually. 
 
