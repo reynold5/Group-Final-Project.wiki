@@ -25,5 +25,5 @@ Sean:
 
 _4-8 Weeks:_ The rest of these tasks will be completed as a group. 
 
-Generally, at this point we will be combining the systems that we've worked on individually. 
+Generally, at this point we will be combining the systems that we've worked on individually. Figure out how to activate the actuator when either pressure sensor is triggered.  Figure out how the actuator position can be controlled by the ultrasonic sensor. 
 
