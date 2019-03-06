@@ -15,6 +15,7 @@ Optional Features:
 **Plan:**
 
 _Within 4 weeks:_
+General research relating to our base and optional sensor systems and code.  We will need to verify the basic code required for each of our sensors works individually with the Arduino. 
 
 Danielle: Research how electronic actuator functions in relation to the code.
 
