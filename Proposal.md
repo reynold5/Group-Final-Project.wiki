@@ -1,4 +1,4 @@
-**Goal:** Our goal is to create a robot/device that can function as a spotter for the user during weight training.
+**Goal:** Our goal is to create a robot/device that can function as a spotter for the user during weight training. Ideally, this system would mimic the motions of a human spotter while the user is bench pressing.  This purpose of this system is to assist someone who is bench pressing to ensure the users safety. 
 
 **Features:**
 
