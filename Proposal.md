@@ -11,6 +11,6 @@ Basic Features:
 
 Advanced Features: 
 * Acceleration detection system, uses an accelerator to measure the speed at which the lifter is moving to detect muscle fatigue and a slowing pace.
-* 
+* Ultrasonic sensor position detector, this would mimic the actual motion of having a spotter, sensor would be at end of actuator facing up at the bar to determine change in distance which would move up or down the attuator in relation to bar position. 
 
 **Plan:**
