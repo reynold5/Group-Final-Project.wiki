@@ -11,6 +11,6 @@ Basic Features:
 
 Advanced Features: 
 * Acceleration detection system, uses an accelerator to measure the speed at which the lifter is moving to detect muscle fatigue and a slowing pace.
-* Repetition display, displays the number of reps completed by the user.  
+* 
 
 **Plan:**
