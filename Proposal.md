@@ -1,12 +1,13 @@
 This should be written to describe the goal, possible features, and a preliminary plan on what needs to be done and who will work on what.
 
-Goal: Our goal is to create a robot/device that can function as a spotter for the user during weight training.
+**Goal:** Our goal is to create a robot/device that can function as a spotter for the user during weight training.
 
-Features: 
+**Features: **
 Basic Features: 
 * Emergency response system, uses electronic actuator with pressure sensors that the user can trigger for spotter to activate.
 * Emergency bypass button, when the button is depressed the actuator automatically lifts.   
+* Activation buzzer, buzzes when pressure sensor or emergency bypass button is pressed or triggered.
 
 Advanced Features: 
 
-Plan:
+**Plan:**
