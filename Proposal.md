@@ -17,7 +17,7 @@ Optional Features:
 _Within 4 weeks:_
 General research relating to our base and optional sensor systems and code.  We will need to verify the basic code required for each of our sensors works individually with the Arduino. 
 
-Danielle: Research how electronic actuator functions in relation to the code. Figure out how to measure specific distances or points/lengths on the actuator. Figure out whether I can get the actuator to move incrementally or smoothly relating to the movement of the lifter. 
+Danielle: Research how electronic actuator functions in relation to the code. Figure out how to measure specific distances or points/lengths on the actuator. Figure out whether I can get the actuator to move incrementally or smoothly relating to the movement of the lifter. Determine how to affect the speed of the actuator.  
 
 Matt: Create system where an accelerometer triggers a buzzer during a long period of no movement or with rapid downward movement.
 
@@ -25,5 +25,5 @@ Sean:
 
 _4-8 Weeks:_ The rest of these tasks will be completed as a group. 
 
-Generally, at this point we will be combining the systems that we've worked on individually. Figure out how to activate the actuator when either pressure sensor is triggered.  Figure out how the actuator position can be controlled by the ultrasonic sensor. 
+Generally, at this point we will be combining the systems that we've worked on individually. Figure out how to activate the actuator when either pressure sensor is triggered.  Figure out how the actuator position can be controlled by the ultrasonic sensor and the accelerometer.  Figure out how the emergency button will trigger the actuator.  
 
