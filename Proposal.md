@@ -16,5 +16,7 @@ Optional Features:
 
 _Within 4 weeks:_
 Danielle: Research how electronic actuator functions in relation to the code.
+
 Matt: 
+
 Sean:
