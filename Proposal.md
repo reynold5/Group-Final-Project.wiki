@@ -19,7 +19,7 @@ General research relating to our base and optional sensor systems and code.  We 
 
 Danielle: Research how electronic actuator functions in relation to the code. Figure out how to measure specific distances or points/lengths on the actuator.
 
-Matt: 
+Matt: Create system where an accelerometer triggers a buzzer during a long period of no movement or with rapid downward movement.
 
 Sean:
 
