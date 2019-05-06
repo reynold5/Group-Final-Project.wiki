@@ -4,4 +4,4 @@ Table of costs to build the project (both our prototype and full scale), includi
 
 The hourly wage for each group member was taken from the hourly wage that they receive at their current employment.
 
-## Total: $1,315.74
+### Total Cost: $1,315.74
