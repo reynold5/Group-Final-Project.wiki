@@ -8,3 +8,4 @@ The following information pertains to our original design of an Auto-Spotter emb
 Full Demo Video:
 
 **Components List & Function:**
+* Linear Actuators:  Two linear actuators are used as the main lifting apparatus for the design.  These actuators move linearly in relationship to the movement tracked by the IRLED's and IR sensors. 
