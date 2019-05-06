@@ -1,6 +1,8 @@
 **Original Design By:** 
 Sean Malloy
+
 Matt Opsitnick
+
 Danielle Fassetta
 
 **Project Description:**
