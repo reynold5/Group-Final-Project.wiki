@@ -8,4 +8,4 @@ The following information pertains to our original design of an Auto-Spotter emb
 Full Demo Video:
 
 **Components List & Function:**
-* Linear Actuators:  Two linear actuators are used as the main lifting apparatus for the design.  These actuators move linearly in relationship to the movement tracked by the IRLED's and IR sensors. The movement of the actuators follows the arm movements of the user at a particular speed. Since the movement of the actuators is limited to one speed, for this prototype, the movement of the bench press bar is also limited to this speed.  
+* Linear Actuators:  Two, 100mm 63:1, linear actuators are used as the main lifting apparatus for the design.  These actuators move linearly in relationship to the movement tracked by the IRLED's and IR sensors. The movement of the actuators follows the arm movements of the user at a particular speed. Since the movement of the actuators is limited to one speed (63:1), for this prototype, the movement of the bench press bar is also limited to this speed.  
