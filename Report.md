@@ -13,8 +13,8 @@ Full Demo Video: https://youtu.be/SAPEmpEBA-U
 * IRLED's/IR Recievers: Four IRLED's were used to create IR beams that the bench press bar passes through. The beams are positioned directly across (approximately 3 inches away) from four IR receivers.  As the bar passes through the IRLED beams, as each beam breaks (therefore not received by the IR receivers), the linear actuator position is reset.  This process allows the movement of the user to be tracked and mimicked by the linear actuators.  To ensure the IRLED's and IR receivers are aligned properly, four LED's were placed in the controls box and set to illuminate when the the sensors are aligned properly.  
 * Assist Button/Emergency Button: Two buttons were utilized in the design.  The assist button (mounted on the right linear actuator bar holder) can be used by the user as an immediate assist if they can no longer press the bar upward. The user rests the bar directly on this button and it will cause both linear actuators to lift upwards to the maximum extension position. The emergency button (located within arms reach mounted directly underneath the bench) can also be pressed by the user to fully extend both linear actuators to the maximum extension position, elevating all of the weight from the bar off the user.  This button acts as a fail safe in case the assist button fails for any reason.    
 
-**Design Process:    **  
+**Design Process:**
 
-**References: **
+**References:**
 
 General step up for the linear actuators referenced from the following link: http://learn.robotgeek.com/demo-code/119-arduino-linear-actuator-tutorial-button-control-of-a-small-linear-actuator.html
