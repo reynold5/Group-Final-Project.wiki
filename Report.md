@@ -16,4 +16,5 @@ Full Demo Video: https://youtu.be/SAPEmpEBA-U
 **Design Process:    **  
 
 **References: **
+
 General step up for the linear actuators referenced from the following link: http://learn.robotgeek.com/demo-code/119-arduino-linear-actuator-tutorial-button-control-of-a-small-linear-actuator.html
