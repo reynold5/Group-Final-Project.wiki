@@ -19,6 +19,9 @@ Full Demo Video: https://youtu.be/SAPEmpEBA-U
 
 **Design Process:**
 
+*Bar Sensing:*
+Determining how to sense the bench press bar's position began with researching proximity sensors. The original idea in the proposal was to use an ultrasonic sensor, but after more research it was determined that an IR range sensor would be better. An IR range sensor was borrowed and tested with simple code, but it was discovered that its ability to track the bar was limited. The bar had to be positioned directly over the sensor for it to work correctly, any movement to the sides would mess with the value output. For this reason it was decided to switch to IR beams to track the bar level, which work with any position of the bar. *Writing in Progress*
+
 **References:**
 
 General step up for the linear actuators referenced from the following link: http://learn.robotgeek.com/demo-code/119-arduino-linear-actuator-tutorial-button-control-of-a-small-linear-actuator.html
