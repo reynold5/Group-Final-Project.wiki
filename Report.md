@@ -7,13 +7,17 @@ The following information pertains to our original design of an Auto-Spotter emb
 
 Full Demo Video: https://youtu.be/SAPEmpEBA-U
 
+![](https://i.imgur.com/nq5vzxH.png)
+
+**Figure 1:** Auto Spotter Bench Press prototype.
+
 ![](https://i.imgur.com/V7Zq5tz.png)
 
-**Figure 1:** Schematic diagram for IRLED and IR Receiver connections, created using Fritzing. 
+**Figure 2:** Schematic diagram for IRLED and IR Receiver connections, created using Fritzing. 
 
 ![](https://i.imgur.com/B6c1Qan.png)
 
-**Figure 2:** Schematic diagram for linear actuators and push buttons, creatred using Fritzing.
+**Figure 3:** Schematic diagram for linear actuators and push buttons, created using Fritzing.
 
 Note: Actuators and IRLED's/IR Receivers were used utilizing one Arduino.  
 
