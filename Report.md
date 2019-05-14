@@ -11,6 +11,12 @@ Full Demo Video: https://youtu.be/SAPEmpEBA-U
 
 **Figure:** Schematic diagram for IRLED and IR Receiver connections, created using Fritzing. 
 
+![](https://i.imgur.com/B6c1Qan.png)
+
+**Figure:** Schematic diagram for linear actuators and push buttons, creatred using Fritzing.
+
+Note: Actuators and IRLED's/IR Receivers were used utilizing one Arduino.  
+
 **Components List & Function:**
 * Linear Actuators:  Two, 100mm 63:1, linear actuators are used as the main lifting apparatus for the design.  These actuators move linearly in relationship to the movement tracked by the IRLED's and IR sensors. The movement of the actuators follows the arm movements of the user at a particular speed. Since the movement of the actuators is limited to one speed (63:1), for this prototype, the movement of the bench press bar is also limited to this speed.  A 6V adapter powered through a regular wall power outlet, and connected to the barrel connector on the Arduino, was also required to power the actuators. 
 * RobotGeek Sensor Shield (RG-SENSHIELDV2): This shield provides 3-pin connector break out pins for each analog and digital input on the Arduino, giving each pin a direct line to the 5V power source and ground.  This shield was specifically used to ensure power to the linear actuators was regulated properly. 
