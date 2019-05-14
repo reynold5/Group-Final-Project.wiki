@@ -9,11 +9,11 @@ Full Demo Video: https://youtu.be/SAPEmpEBA-U
 
 ![](https://i.imgur.com/V7Zq5tz.png)
 
-**Figure:** Schematic diagram for IRLED and IR Receiver connections, created using Fritzing. 
+**Figure 1:** Schematic diagram for IRLED and IR Receiver connections, created using Fritzing. 
 
 ![](https://i.imgur.com/B6c1Qan.png)
 
-**Figure:** Schematic diagram for linear actuators and push buttons, creatred using Fritzing.
+**Figure 2:** Schematic diagram for linear actuators and push buttons, creatred using Fritzing.
 
 Note: Actuators and IRLED's/IR Receivers were used utilizing one Arduino.  
 
